@@ -1,15 +1,43 @@
+# Hi, I'm Debi Prasad Jyotish 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/debiprasadjyotish)
+### B.Tech Computer Science Engineering Student | AI & ML Enthusiast | Backend Developer
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=debiprasadjyotish29-gif&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=debiprasadjyotish29-gif&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=debiprasadjyotish29-gif&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I am a Computer Science Engineering student passionate about building intelligent applications and scalable backend systems.
+
+Currently exploring **Generative AI, Machine Learning, and Backend Development** while strengthening my problem-solving skills with Java.
 
 ---
-[![](https://komarev.com/ghpvc/?username=debiprasadjyotish29-gif&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 Technical Skills
+
+**Programming Languages**
+- Java
+- Python
+
+**AI & Machine Learning**
+- Machine Learning
+- Generative AI (GenAI)
+
+**Backend Development**
+- FastAPI
+- Django
+
+---
+
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debiprasad-jyotish-2662313b6/)
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=debiprasadjyotish29-gif&show_icons=true&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=debiprasadjyotish29-gif&theme=github-dark-blue&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=debiprasadjyotish29-gif&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+*Building. Learning. Innovating.* 🚀
