@@ -53,5 +53,5 @@ Currently expanding my knowledge in **Java, Spring Boot, Python, Machine Learnin
 - 🔗 LangChain and AI Application Development
 - ⚙️ Backend System Design and Microservices
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+VS CODE
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
